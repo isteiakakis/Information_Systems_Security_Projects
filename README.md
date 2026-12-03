@@ -4,6 +4,13 @@ This repository contains my solution implementations for the course "Information
 
 ### Course Instructor: Sotirios Ioannidis
 
+* Assignment 1: Implementation of the RSA Cryptosystem and Diffie-Hellman Key Exchange
+* Assignment 2: Secure Server-Client Program using OpenSSL
+* Assignment 3: Enhanced Access Control Logging System
+* Assignment 4: SQL Injection
+* Assignment 5: Network Traffic Monitoring Using the Packet Capture Library (libpcap)
+* Assignment 6: Network Scanning and iptables
+* Assignment 7: Buffer Overflow Attack
 
 ## Installation
 
@@ -13,15 +20,6 @@ To run these solutions, you'll need gcc installed on your machine. Once you have
 git clone https://github.com/isteiakakis/Information_Systems_Security_Projects.git
 ```
 
-
 ## Usage
 
 Described in the README.txt file of each assignment.
-
-## Contributing
-
-Contributions are always welcome! If you have any improvements or fixes you'd like to suggest, feel free to fork this repository and submit a pull request.
-
-## License
-
-This project is open source, licensed under the [MIT License](LICENSE).
