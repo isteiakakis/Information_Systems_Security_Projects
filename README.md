@@ -1,4 +1,4 @@
-# Information Systems Security - Solutions
+# Information Systems Security - My Solutions
 
 This repository contains my solution implementations for the course "Information Systems Security".
 
